@@ -1,0 +1,5 @@
+So in this project I have created a dashboard for a startup company Taskflow this is basically a productivity software startup that works on subscription wise. Customer can signup, start a trial, become paying subscribers, choose basic pro or business plans, pay monthly or annually.
+
+Founders asks Taskflow is rapidly growing but are we growing in a healthy way.
+ 
+I took 1,500 customers records from an excel dataset and cleaned them in powerquery fixing duplicates values, missing values, extra spaces, yes/no values and so on. and in Power Bi finally I built the dashboard to show whether the customers were converting, staying and paying. I found that paid social brings the most customers but convert's only 44% of trial users.(against 61-68% elsewhere) and the annual plan earns 62% of revenue from 40 % of customers, so I recommended fixing the paid social trial journey and pushing annual billing.
